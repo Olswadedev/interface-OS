@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CEI — Utilisateurs connectés</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="shell">
+        <header class="topbar" aria-label="Barre supérieure">
+          <div class="topbar-left">
+            <div class="logo-mini" aria-label="Logo CEI">
+              <img src="cei-logo.png" alt="Logo CEI" />
+              <span class="logo-fallback" aria-hidden="true">CEI</span>
+            </div>
+            <div class="topbar-title">
+              <strong>CEI</strong>
+              <span>Liste des utilisateurs connectés</span>
+            </div>
+          </div>
+          <div class="pill">Connectés: 5</div>
+        </header>
+
+        <section class="panel" aria-label="Table des utilisateurs">
+          <div class="panel-head">
+            <div>
+              <h2>Utilisateurs</h2>
+             
+            </div>
+            <a class="link" href="login.html">Déconnexion</a>
+          </div>
+
+          <div class="search-bar">
+            <input
+              class="input search-input"
+              type="text"
+              name="search"
+              placeholder="Rechercher un utilisateur (nom ou email)"
+            />
+            <button class="btn-sm search-btn" type="button">Rechercher</button>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Nom</th>
+                  <th>Email</th>
+                  <th>Statut</th>
+                  <th style="text-align:right;">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Kouadio Jean</td>
+                  <td>jean.kouadio@cei.ci</td>
+                  <td><span class="status"><span class="dot"></span>Connecté</span></td>
+                  <td>
+                    <div class="actions">
+                      <button class="btn-sm" type="button">Modifier</button>
+                      <button class="btn-sm btn-danger" type="button">Supprimer</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Konan Aïcha</td>
+                  <td>aicha.konan@cei.ci</td>
+                  <td><span class="status"><span class="dot"></span>Connecté</span></td>
+                  <td>
+                    <div class="actions">
+                      <button class="btn-sm" type="button">Modifier</button>
+                      <button class="btn-sm btn-danger" type="button">Supprimer</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Traoré Moussa</td>
+                  <td>moussa.traore@cei.ci</td>
+                  <td><span class="status"><span class="dot"></span>Connecté</span></td>
+                  <td>
+                    <div class="actions">
+                      <button class="btn-sm" type="button">Modifier</button>
+                      <button class="btn-sm btn-danger" type="button">Supprimer</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Yao Clarisse</td>
+                  <td>clarisse.yao@cei.ci</td>
+                  <td><span class="status"><span class="dot"></span>Connecté</span></td>
+                  <td>
+                    <div class="actions">
+                      <button class="btn-sm" type="button">Modifier</button>
+                      <button class="btn-sm btn-danger" type="button">Supprimer</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Diabaté Ibrahim</td>
+                  <td>ibrahim.diabate@cei.ci</td>
+                  <td><span class="status"><span class="dot"></span>Connecté</span></td>
+                  <td>
+                    <div class="actions">
+                      <button class="btn-sm" type="button">Modifier</button>
+                      <button class="btn-sm btn-danger" type="button">Supprimer</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

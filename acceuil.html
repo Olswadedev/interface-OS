@@ -1,0 +1,85 @@
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CEI - Accueil</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="shell">
+        <nav class="nav" aria-label="Navigation principale">
+          <div class="nav-left">
+            <span class="nav-brand">CEI</span>
+          </div>
+          <div class="nav-right">
+            <a class="nav-link active" href="accueil.html">Accueil</a>
+            <a class="nav-link" href="#apropos">A propos</a>
+            <a class="nav-link" href="#fonctionnalites">Fonctionnalites</a>
+            <a class="nav-link" href="#plus">Plus</a>
+          </div>
+        </nav>
+        <header class="topbar" aria-label="Barre superieure">
+          <div class="topbar-left">
+            <div class="logo-mini" aria-label="Logo CEI">
+              <img src="cei-logo.png" alt="Logo CEI" />
+              <span class="logo-fallback" aria-hidden="true">CEI</span>
+            </div>
+            <div class="topbar-title">
+              <strong>CEI</strong>
+              <span>Interface de gestion</span>
+            </div>
+          </div>
+          <div class="pill">Bienvenue</div>
+        </header>
+
+        <section class="panel home-panel" aria-label="Contenu accueil" id="apropos">
+          <div class="home-hero">
+            <div class="home-head">
+              <div class="home-logo">
+                <div class="logo-wrap" aria-label="Logo CEI">
+                  <img class="logo" src="cei-logo.png" alt="Logo CEI" />
+                  <span class="logo-fallback">CEI</span>
+                </div>
+              </div>
+
+              <div class="home-text">
+                <h1 class="home-title">Espace CEI</h1>
+                <p class="subtitle home-subtitle">
+                  Gerez les utilisateurs et accedez a votre espace securise.
+                </p>
+              </div>
+            </div>
+
+            <div class="feature-grid" aria-label="Fonctionnalites" id="fonctionnalites">
+              <div class="feature-tile">
+                <div class="feature-title">Connexion</div>
+                <div class="feature-desc">Accedez a la liste des utilisateurs.</div>
+              </div>
+              <div class="feature-tile">
+                <div class="feature-title">Utilisateurs</div>
+                <div class="feature-desc">Modifier et supprimer depuis la table.</div>
+              </div>
+              <div class="feature-tile">
+                <div class="feature-title">Interface propre</div>
+                <div class="feature-desc">Design clair et coherent (maquette).</div>
+              </div>
+            </div>
+
+            <div class="btn-row" aria-label="Actions principales">
+              <a class="btn" href="login.html">Se connecter</a>
+              <a class="btn" href="inscription.html">S'inscrire</a>
+            </div>
+
+            <p class="hint" id="plus">
+              Utilise les deux boutons pour acceder au login ou a l'inscription.
+            </p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
+

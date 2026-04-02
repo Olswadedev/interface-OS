@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CEI - Inscription</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-label="Formulaire d'inscription">
+        <div class="brand">
+          <div class="logo-wrap" aria-label="Logo CEI">
+            <img class="logo" src="cei-logo.png" alt="Logo CEI" />
+            <span class="logo-fallback">CEI</span>
+          </div>
+          <h1 class="title">Inscription</h1>
+          <p class="subtitle">Creez votre compte en renseignant vos informations.</p>
+        </div>
+
+        <form action="users.html" method="get">
+          <div class="two-cols">
+            <div class="field">
+              <label class="label" for="nom">Nom</label>
+              <input class="input" id="nom" name="nom" type="text" placeholder="ex: Kouadio" required />
+            </div>
+            <div class="field">
+              <label class="label" for="prenom">Prenom</label>
+              <input class="input" id="prenom" name="prenom" type="text" placeholder="ex: Jean" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" placeholder="ex: nom@domaine.com" required />
+          </div>
+
+          <div class="field">
+            <label class="label" for="password">Mot de passe</label>
+            <input class="input" id="password" name="password" type="password" placeholder="********" required />
+          </div>
+
+          <div class="field">
+            <label class="label" for="confirm_password">Confirmer le mot de passe</label>
+            <input class="input" id="confirm_password" name="confirm_password" type="password" placeholder="********" required />
+          </div>
+
+          <div class="row">
+            <a class="link" href="login.html">J'ai deja un compte</a>
+            <span></span>
+          </div>
+
+          <button class="btn" type="submit">S'inscrire</button>
+
+          
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
+

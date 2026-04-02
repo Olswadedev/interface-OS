@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CEI — Connexion</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-label="Formulaire de connexion">
+        <div class="brand">
+          <div class="logo-wrap" aria-label="Logo CEI">
+            <img class="logo" src="cei-logo.png" alt="Logo CEI" />
+            <span class="logo-fallback">CEI</span>
+          </div>
+          <h1 class="title">Connexion</h1>
+       
+        </div>
+
+        <form action="users.html" method="get">
+          <div class="field">
+            <label class="label" for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" placeholder="ex: nom@domaine.com" required />
+          </div>
+
+          <div class="field">
+            <label class="label" for="password">Mot de passe</label>
+            <input class="input" id="password" name="password" type="password" placeholder="••••••••" required />
+          </div>
+
+          <div class="row">
+            <span></span>
+            <a class="link" href="login.html" aria-label="Mot de passe oublié (maquette)">Mot de passe oublié ?</a>
+          </div>
+
+          <button class="btn" type="submit">Connexion</button>
+        </form>
+
+       
